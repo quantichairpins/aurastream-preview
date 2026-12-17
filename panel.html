@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#10161c" />
+    <meta name="description" content="Soundscapes that evolve with you. Generated on your device." />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <title>Aura Stream: classic panel</title>
+    <script type="module" crossorigin src="./assets/panel-DmzboWp8.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+    <link rel="modulepreload" crossorigin href="./assets/engine-BFKac3Ki.js">
+    <link rel="stylesheet" crossorigin href="./assets/panel-C-I5UBX-.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="top">
+        <a class="brand" href="./">Aura Stream</a>
+        <span class="motto">Soundscapes that evolve with you.</span>
+      </header>
+
+      <section class="card" aria-label="Player">
+        <div class="now">
+          <div class="orb" id="orb" aria-hidden="true"></div>
+          <div>
+            <p class="eyebrow" id="status">Ready</p>
+            <h1 id="preset-name"></h1>
+            <p class="tagline" id="preset-tagline"></p>
+          </div>
+        </div>
+
+        <div class="presets" id="presets" role="radiogroup" aria-label="Soundscape"></div>
+
+        <div class="row">
+          <button class="tile play" id="play" type="button">Play</button>
+          <label class="tile">
+            <span class="tile-label">Timer <span class="value" id="remaining"></span></span>
+            <select id="timer">
+              <option value="0">Off</option>
+              <option value="15">15 min</option>
+              <option value="20">20 min</option>
+              <option value="30">30 min</option>
+              <option value="45">45 min</option>
+              <option value="60">60 min</option>
+              <option value="90">90 min</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="row stack">
+          <label class="tile">
+            <span class="tile-label">Warmth <span class="value" id="warmth-value"></span></span>
+            <input type="range" id="warmth" min="0" max="1" step="0.01" />
+          </label>
+          <label class="tile">
+            <span class="tile-label">Intensity <span class="value" id="intensity-value"></span></span>
+            <input type="range" id="intensity" min="0" max="1" step="0.01" />
+          </label>
+        </div>
+
+        <h2>Layers</h2>
+        <div class="row three">
+          <label class="tile">
+            <span class="tile-label">Sound bath <span class="value" id="bath-value"></span></span>
+            <input type="range" id="bath" min="0" max="1" step="0.01" />
+          </label>
+          <label class="tile">
+            <span class="tile-label">Soft ambient <span class="value" id="ambient-value"></span></span>
+            <input type="range" id="ambient" min="0" max="1" step="0.01" />
+          </label>
+          <label class="tile">
+            <span class="tile-label">Noise <span class="value" id="noise-value"></span></span>
+            <input type="range" id="noise" min="0" max="1" step="0.01" />
+          </label>
+        </div>
+
+        <h2>Output</h2>
+        <div class="row">
+          <label class="tile">
+            <span class="tile-label">Volume <span class="value" id="volume-value"></span></span>
+            <input type="range" id="volume" min="0" max="1" step="0.01" />
+          </label>
+          <label class="tile">
+            <span class="tile-label">Fade-out</span>
+            <select id="fade">
+              <option value="30">30 sec</option>
+              <option value="120">2 min</option>
+              <option value="300">5 min</option>
+              <option value="600">10 min</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="foot">
+          <button class="link" id="reseed" type="button">New variation</button>
+          <span class="seed" id="seed"></span>
+        </div>
+      </section>
+
+      <p class="note">Sound is generated on this device. Nothing is streamed or uploaded.</p>
+    </main>
+  </body>
+</html>

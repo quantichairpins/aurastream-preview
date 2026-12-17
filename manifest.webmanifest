@@ -1,0 +1,12 @@
+{
+  "name": "Aura Stream",
+  "short_name": "Aura Stream",
+  "description": "Soundscapes that evolve with you.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#10161c",
+  "theme_color": "#10161c",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
